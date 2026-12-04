@@ -1,5 +1,5 @@
 ---
-title: ISS SSTV Events
+title: ARISS SSTV Events
 description: Receive images from ISS SSTV events.
 tags:
   - events
@@ -51,7 +51,7 @@ HOW TO USE THIS TEMPLATE
 9. Throughout the duration of the pass, continue lowering the frequency due to Doppler effect. 
 	1. If the event is on 437.550MHz, you may want to end around 437.542 MHz by the end of the pass. (Again, this is from trial and error rather than math calculations; feel free to do the math.)
 
-`[!warning]`
+[!warning]
 If you are using a yagi antenna, be aware to not touch the antenna if you are in transmision mode as you can get RF burns. 
 
 ## Images
