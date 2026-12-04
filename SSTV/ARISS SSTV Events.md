@@ -1,5 +1,5 @@
 ---
-title: ISS SSTV Events
+title: ARISS SSTV Events
 description: Receive images from ISS SSTV events.
 tags:
   - events
